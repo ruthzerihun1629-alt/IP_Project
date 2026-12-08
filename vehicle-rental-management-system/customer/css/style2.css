@@ -1,0 +1,314 @@
+```css
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    background: #12345a;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h1 {
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+header hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin: 12px 0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    padding: 8px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #65c8ff;
+}
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+main {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+main h2 {
+    color: #12345a;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+main > p {
+    color: #68778a;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+h3 {
+    color: #12345a;
+    font-size: 19px;
+    margin: 30px 0 15px;
+    padding-left: 12px;
+    border-left: 4px solid #2196f3;
+}
+
+/* =================================
+   TABLE DESIGN
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    border: 1px solid #e1e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #12345a;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 15px;
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e8edf3;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background: #f5f8fc;
+}
+
+tr:hover {
+    background: #edf5ff;
+}
+
+td:first-child {
+    font-weight: 600;
+    color: #34495e;
+}
+
+/* Total amount row */
+table:last-of-type tr:last-child {
+    background: #e8f2ff;
+    color: #12345a;
+    font-weight: bold;
+}
+
+table:last-of-type tr:last-child th {
+    background: #dceaff;
+    color: #12345a;
+}
+
+/* =================================
+   PAYMENT METHOD FORM
+================================= */
+
+form {
+    background: #f7faff;
+    border: 1px solid #e1e8f0;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+form p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border: 1px solid #e1e8f0;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+form p:hover {
+    border-color: #2196f3;
+    background: #f0f7ff;
+}
+
+input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1769aa;
+    cursor: pointer;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #34495e;
+}
+
+/* =================================
+   PROCEED BUTTON
+================================= */
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0d4778;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(23,105,170,0.2);
+}
+
+/* =================================
+   NOTE SECTION
+================================= */
+
+main > p strong {
+    color: #12345a;
+}
+
+main > p:has(strong) {
+    background: #fff8e6;
+    border-left: 4px solid #f0ad36;
+    padding: 15px;
+    border-radius: 5px;
+    color: #795719;
+}
+
+/* =================================
+   RECEIPT LINK
+================================= */
+
+main > p a {
+    color: #1769aa;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+main > p a:hover {
+    color: #0d4778;
+    text-decoration: underline;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #12345a;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+footer hr {
+    display: none;
+}
+
+footer p {
+    font-size: 14px;
+    color: #d5e3f2;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        margin: 20px 12px;
+        padding: 22px 15px;
+    }
+
+    main h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 10px 8px;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    form p {
+        padding: 12px;
+    }
+}
+```

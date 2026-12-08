@@ -1,0 +1,337 @@
+```css
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    background: #12345a;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+header hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin: 12px 0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    padding: 8px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #65c8ff;
+}
+
+/* =====================================
+   MAIN RECEIPT CONTAINER
+===================================== */
+
+main {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+main > h2 {
+    text-align: center;
+    color: #12345a;
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+main > p {
+    text-align: center;
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+main > hr {
+    border: none;
+    border-top: 2px dashed #cbd5e1;
+    margin: 25px 0;
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+h3 {
+    color: #12345a;
+    font-size: 18px;
+    margin: 30px 0 15px;
+    padding-left: 12px;
+    border-left: 4px solid #2196f3;
+}
+
+/* =====================================
+   TABLE DESIGN
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+th {
+    background: #12345a;
+    color: white;
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 13px 16px;
+    border-bottom: 1px solid #e8edf3;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background: #f7faff;
+}
+
+tr:hover {
+    background: #edf5ff;
+}
+
+td:first-child {
+    font-weight: 600;
+    color: #34495e;
+}
+
+/* =====================================
+   TOTAL AMOUNT HIGHLIGHT
+===================================== */
+
+table:nth-of-type(3) tr:last-child {
+    background: #e6f0ff;
+}
+
+table:nth-of-type(3) tr:last-child th {
+    background: #e6f0ff;
+    color: #12345a;
+    font-size: 16px;
+    padding: 17px;
+    border-top: 2px solid #1769aa;
+}
+
+/* =====================================
+   PAYMENT STATUS
+===================================== */
+
+table:last-of-type tr:last-child td:last-child b {
+    display: inline-block;
+    background: #dcfce7;
+    color: #15803d;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* =====================================
+   RECEIPT BOTTOM SECTION
+===================================== */
+
+center {
+    margin-top: 30px;
+}
+
+center p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* =====================================
+   PRINT BUTTON
+===================================== */
+
+button {
+    background: #1769aa;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0d4778;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   BACK LINK
+===================================== */
+
+center a {
+    display: inline-block;
+    color: #1769aa;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+center a:hover {
+    color: #0d4778;
+    text-decoration: underline;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #12345a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+footer p {
+    color: #d5e3f2;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    main {
+        margin: 20px 12px;
+        padding: 22px 15px;
+    }
+
+    main > h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    th, td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+}
+
+/* =====================================
+   PRINT RECEIPT
+===================================== */
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header,
+    footer,
+    button,
+    center a {
+        display: none !important;
+    }
+
+    main {
+        max-width: 100%;
+        margin: 0;
+        padding: 15px;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    main > h2 {
+        color: black;
+    }
+
+    table {
+        page-break-inside: avoid;
+    }
+
+    th {
+        background: #e5e7eb !important;
+        color: black !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    table:nth-of-type(3) tr:last-child th {
+        background: #e5e7eb !important;
+        color: black !important;
+    }
+
+    h3 {
+        color: black;
+    }
+}
+```
