@@ -1,7 +1,4 @@
-```css
-/* ==============================
-   GLOBAL STYLES
-================================ */
+
 
 * {
     margin: 0;
@@ -16,9 +13,7 @@ body {
     line-height: 1.6;
 }
 
-/* ==============================
-   HEADER & NAVIGATION
-================================ */
+
 
 header {
     background: #12345a;
@@ -56,9 +51,7 @@ nav a:hover {
     color: #65c8ff;
 }
 
-/* ==============================
-   MAIN CONTENT
-================================ */
+
 
 main {
     max-width: 950px;
@@ -80,9 +73,6 @@ main > p {
     margin-bottom: 30px;
 }
 
-/* ==============================
-   SECTION HEADINGS
-================================ */
 
 h3 {
     color: #12345a;
@@ -92,9 +82,7 @@ h3 {
     border-left: 4px solid #2196f3;
 }
 
-/* ==============================
-   TABLE DESIGN
-================================ */
+
 
 table {
     width: 100%;
@@ -132,9 +120,6 @@ td:first-child {
     color: #34495e;
 }
 
-/* ==============================
-   PAYMENT STATUS
-================================ */
 
 td strong {
     display: inline-block;
@@ -145,9 +130,7 @@ td strong {
     font-size: 13px;
 }
 
-/* ==============================
-   NEXT STEPS
-================================ */
+
 
 main ul {
     list-style: none;
@@ -174,9 +157,7 @@ main ul li a:hover {
     transform: translateY(-2px);
 }
 
-/* ==============================
-   FOOTER
-================================ */
+
 
 footer {
     background-color: #12345a;
@@ -191,9 +172,6 @@ footer p {
     color: #d5e3f2;
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-================================ */
 
 @media (max-width: 768px) {
 

@@ -1,7 +1,3 @@
-```css
-/* =====================================
-   GLOBAL STYLES
-===================================== */
 
 * {
     margin: 0;
@@ -16,9 +12,7 @@ body {
     line-height: 1.6;
 }
 
-/* =====================================
-   HEADER
-===================================== */
+
 
 header {
     background: #12345a;
@@ -57,9 +51,7 @@ nav a:hover {
     color: #65c8ff;
 }
 
-/* =====================================
-   MAIN RECEIPT CONTAINER
-===================================== */
+
 
 main {
     max-width: 900px;
@@ -90,9 +82,7 @@ main > hr {
     margin: 25px 0;
 }
 
-/* =====================================
-   SECTION HEADINGS
-===================================== */
+
 
 h3 {
     color: #12345a;
@@ -102,9 +92,7 @@ h3 {
     border-left: 4px solid #2196f3;
 }
 
-/* =====================================
-   TABLE DESIGN
-===================================== */
+
 
 table {
     width: 100%;
@@ -142,9 +130,7 @@ td:first-child {
     color: #34495e;
 }
 
-/* =====================================
-   TOTAL AMOUNT HIGHLIGHT
-===================================== */
+
 
 table:nth-of-type(3) tr:last-child {
     background: #e6f0ff;
@@ -158,9 +144,7 @@ table:nth-of-type(3) tr:last-child th {
     border-top: 2px solid #1769aa;
 }
 
-/* =====================================
-   PAYMENT STATUS
-===================================== */
+
 
 table:last-of-type tr:last-child td:last-child b {
     display: inline-block;
@@ -171,9 +155,7 @@ table:last-of-type tr:last-child td:last-child b {
     font-size: 13px;
 }
 
-/* =====================================
-   RECEIPT BOTTOM SECTION
-===================================== */
+
 
 center {
     margin-top: 30px;
@@ -185,9 +167,7 @@ center p {
     margin-bottom: 18px;
 }
 
-/* =====================================
-   PRINT BUTTON
-===================================== */
+
 
 button {
     background: #1769aa;
@@ -206,9 +186,6 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* =====================================
-   BACK LINK
-===================================== */
 
 center a {
     display: inline-block;
@@ -242,9 +219,7 @@ footer p {
     margin: 5px 0;
 }
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+
 
 @media (max-width: 768px) {
 
@@ -284,9 +259,7 @@ footer p {
     }
 }
 
-/* =====================================
-   PRINT RECEIPT
-===================================== */
+
 
 @media print {
 
