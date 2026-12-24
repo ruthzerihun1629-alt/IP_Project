@@ -1,45 +1,258 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<link rel="stylesheet" href="css/customer.css">
 <head>
-    <title>My Bookings</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and manage your vehicle rental bookings.">
+
+    <title>My Bookings | Vehicle Rental Management System</title>
 </head>
+
 <body>
 
-    <h1>My Bookings</h1>
+    <header>
 
-    <table border="1">
-        <tr>
-            <th>Vehicle</th>
-            <th>Booking Reference</th>
-            <th>Rental Dates</th>
-            <th>Total Cost</th>
-            <th>Status</th>
-        </tr>
+        <h1>Vehicle Rental Management System</h1>
 
-        <tr>
-            <td>Toyota Corolla</td>
-            <td>BK001</td>
-            <td>Nov 1 - Nov 3</td>
-            <td>$100</td>
-            <td>Pending</td>
-        </tr>
+        <p>Manage your vehicle reservations in one place.</p>
 
-        <tr>
-            <td>Toyota Hilux</td>
-            <td>BK002</td>
-            <td>Nov 10 - Nov 12</td>
-            <td>$150</td>
-            <td>Approved</td>
-        </tr>
-    </table>
-    <h2>Upcoming Reservations</h2>
-<p>BK001 - Toyota Corolla - Pending</p>
+        <nav aria-label="Main Navigation">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../vehicles.html">Browse Vehicles</a></li>
+        <li><a href="../index.html">Logout</a></li>
+    </ul>
+</nav>
 
-<h2>Completed Reservations</h2>
-<p>BK002 - Toyota Hilux - Approved</p>
+    </header>
 
-<h2>Cancelled Reservations</h2>
-<p>No cancelled reservations.</p>
+
+    <main>
+
+        <section>
+
+            <h2>My Vehicle Bookings</h2>
+
+            <p>
+                Welcome to your booking dashboard. Here you can
+                view your reservations and track your rental information.
+            </p>
+
+        </section>
+
+
+        <!-- Booking Summary -->
+        <section>
+
+            <h2>Booking Summary</h2>
+
+            <dl>
+                <dt>Total Bookings</dt>
+                <dd>View all your reservations</dd>
+
+                <dt>Upcoming Bookings</dt>
+                <dd>Reservations scheduled for future dates</dd>
+
+                <dt>Completed Bookings</dt>
+                <dd>Vehicles already returned</dd>
+
+                <dt>Cancelled Bookings</dt>
+                <dd>Reservations that have been cancelled</dd>
+            </dl>
+
+        </section>
+
+
+        <!-- Search and Filter Bookings -->
+        <section>
+
+            <h2>Find a Booking</h2>
+
+            <form action="#" method="get">
+
+                <label for="bookingSearch">Booking ID or Vehicle Name:</label>
+                <input type="search" id="bookingSearch" name="search"
+                    placeholder="Search your bookings">
+
+                <br><br>
+
+                <label for="bookingStatus">Booking Status:</label>
+
+                <select id="bookingStatus" name="status">
+                    <option value="">All Bookings</option>
+                    <option value="pending">Pending</option>
+                    <option value="confirmed">Confirmed</option>
+                    <option value="active">Active</option>
+                    <option value="completed">Completed</option>
+                    <option value="cancelled">Cancelled</option>
+                </select>
+
+                <br><br>
+
+                <label for="bookingDate">Booking Date:</label>
+                <input type="date" id="bookingDate" name="bookingDate">
+
+                <br><br>
+
+                <button type="submit">Search</button>
+                <button type="reset">Clear Filters</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Booking Records -->
+        <section>
+
+            <h2>My Reservation Records</h2>
+
+            <table border="1">
+
+                <caption>List of your vehicle rental reservations</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Booking ID</th>
+                        <th scope="col">Vehicle</th>
+                        <th scope="col">Pickup Date</th>
+                        <th scope="col">Return Date</th>
+                        <th scope="col">Total Cost</th>
+                        <th scope="col">Booking Status</th>
+                        <th scope="col">Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td colspan="7">
+                            No bookings to display yet.
+                            Your reservations will appear here after you book a vehicle.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Booking Information -->
+        <section>
+
+            <h2>Important Booking Information</h2>
+
+            <article>
+
+                <h3>Pending</h3>
+
+                <p>Your reservation is waiting for confirmation.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Confirmed</h3>
+
+                <p>Your vehicle reservation has been approved.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Active</h3>
+
+                <p>You have collected the vehicle and the rental period is ongoing.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Completed</h3>
+
+                <p>The rental period has ended and the vehicle has been returned.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Cancelled</h3>
+
+                <p>The reservation has been cancelled.</p>
+
+            </article>
+
+        </section>
+
+
+        <aside>
+
+            <h2>Need Assistance?</h2>
+
+            <p>
+                If you have questions about a reservation,
+                contact the rental company's customer support.
+            </p>
+
+            <details>
+
+                <summary>Can I cancel a booking?</summary>
+
+                <p>
+                    Cancellation depends on the company's rental
+                    and cancellation policies.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>What should I bring when collecting a vehicle?</summary>
+
+                <p>
+                    Bring your valid driving licence and any other
+                    documents required by the rental company.
+                </p>
+
+            </details>
+
+        </aside>
+
+
+        <section>
+
+            <h2>Ready to Rent a Vehicle?</h2>
+
+            <p>
+                Explore available vehicles and make your next reservation.
+            </p>
+
+            <a href="../index.html">Return to Home Page</a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <address>
+            Vehicle Rental Management System<br>
+            Customer Support
+        </address>
+
+        <p>
+            <small>
+                &copy; 2026 Vehicle Rental Management System.
+                All rights reserved.
+            </small>
+        </p>
+
+    </footer>
 
 </body>
+
 </html>

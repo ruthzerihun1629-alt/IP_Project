@@ -1,25 +1,169 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<link rel="stylesheet" href="css/customer.css">
 <head>
-    <title>Login</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Customer login page for the Vehicle Rental Management System.">
+
+    <title>Customer Login | Vehicle Rental Management System</title>
 </head>
+
 <body>
 
-    <h1>Customer Login</h1>
+    <header>
 
-    <form>
-        <label>Email or Username:</label>
-        <input type="text"><br><br>
+        <h1>Vehicle Rental Management System</h1>
 
-        <label>Password:</label>
-        <input type="password"><br><br>
+        <p>Welcome back! Sign in to continue your journey.</p>
 
-        <button type="submit">Login</button>
-    </form>
+        <nav aria-label="Main Navigation">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="register.html">Sign Up</a></li>
+    </ul>
+</nav>
 
-    <p>Don't have an account?
-        <a href="register.html">Register</a>
-    </p>
+    </header>
+
+
+    <main>
+
+        <section>
+
+            <h2>Customer Sign In</h2>
+
+            <p>
+                Log in to your account to browse vehicles,
+                make reservations, and manage your bookings.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Login Details</legend>
+
+                    <p>
+                        <label for="email">Email Address or Username:</label>
+                        <input type="text" id="email" name="email"
+                            placeholder="Enter your email or username"
+                            autocomplete="username" required>
+                    </p>
+
+                    <p>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password" required>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="remember" name="remember" value="yes">
+                        <label for="remember">Remember Me</label>
+                    </p>
+
+                    <p>
+                        <a href="forgot-password.html">Forgot Password?</a>
+                    </p>
+
+                    <button type="submit">Sign In</button>
+
+                    <button type="reset">Clear</button>
+
+                </fieldset>
+
+            </form>
+
+            <p>
+                Don't have an account?
+                <a href="register.html">Create an Account</a>
+            </p>
+
+        </section>
+
+
+        <section>
+
+            <h2>Customer Account Benefits</h2>
+
+            <article>
+
+                <h3>Browse Available Vehicles</h3>
+
+                <p>Explore vehicles and find one that meets your transportation needs.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Manage Reservations</h3>
+
+                <p>View your bookings and check their reservation status.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Rental History</h3>
+
+                <p>Review your previous and completed vehicle rentals.</p>
+
+            </article>
+
+            <article>
+
+                <h3>Manage Your Profile</h3>
+
+                <p>Access and update your personal account information.</p>
+
+            </article>
+
+        </section>
+
+
+        <aside>
+
+            <h2>Login Help</h2>
+
+            <p>
+                Use the email address or username and password
+                associated with your registered customer account.
+            </p>
+
+            <details>
+
+                <summary>Why can't I log in?</summary>
+
+                <p>
+                    Check that your username, email address, and password
+                    are correct. If you still cannot access your account,
+                    contact customer support.
+                </p>
+
+            </details>
+
+        </aside>
+
+    </main>
+
+
+    <footer>
+
+        <address>
+            Vehicle Rental Management System<br>
+            Customer Support
+        </address>
+
+        <p>
+            <small>
+                &copy; 2026 Vehicle Rental Management System.
+                All rights reserved.
+            </small>
+        </p>
+
+    </footer>
 
 </body>
+
 </html>

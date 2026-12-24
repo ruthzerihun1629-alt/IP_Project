@@ -1,0 +1,364 @@
+/* =================================
+   GENERAL PAGE STYLING
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    background-color: #172f4d;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    color: #d9e5f2;
+    margin-top: 8px;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+nav {
+    margin-top: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #8dc8ff;
+}
+
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #e1e7ef;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #172f4d;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #245b89;
+    font-size: 19px;
+}
+
+p {
+    font-size: 15px;
+}
+
+
+/* =================================
+   FORMS
+================================= */
+
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 1px solid #d5dee9;
+    border-radius: 7px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: #fbfcfe;
+}
+
+legend {
+    color: #245b89;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 0 10px;
+}
+
+label {
+    display: inline-block;
+    font-weight: bold;
+    color: #34465a;
+    margin-bottom: 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3185c5;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 7px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+button {
+    background-color: #2478b8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+}
+
+button:hover {
+    background-color: #175b91;
+}
+
+
+/* =================================
+   LINKS
+================================= */
+
+a {
+    color: #2478b8;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #124d7b;
+    text-decoration: underline;
+}
+
+
+/* =================================
+   ARTICLES AND INFORMATION BOXES
+================================= */
+
+article {
+    background-color: #f3f7fc;
+    padding: 20px;
+    margin: 18px 0;
+    border-left: 4px solid #3185c5;
+    border-radius: 5px;
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+
+/* =================================
+   BOOKING SUMMARY
+================================= */
+
+dl {
+    padding: 10px;
+}
+
+dt {
+    font-weight: bold;
+    color: #245b89;
+    margin-top: 15px;
+}
+
+dd {
+    margin-left: 0;
+    color: #555555;
+}
+
+
+/* =================================
+   BOOKING TABLE
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    color: #172f4d;
+    padding: 15px;
+}
+
+th {
+    background-color: #172f4d;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border: 1px solid #e0e6ed;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5fa;
+}
+
+
+/* =================================
+   HELP AND INFORMATION
+================================= */
+
+aside {
+    background-color: #eaf3fb;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-left: 5px solid #3185c5;
+    border-radius: 6px;
+}
+
+aside h2 {
+    color: #172f4d;
+}
+
+details {
+    background-color: white;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #dce5ee;
+    border-radius: 5px;
+}
+
+summary {
+    color: #245b89;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #172f4d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+
+footer address {
+    font-style: normal;
+    line-height: 1.8;
+}
+
+footer p {
+    color: #d9e5f2;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   SMALL SCREEN DESIGN
+================================= */
+
+@media screen and (max-width: 700px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+}
