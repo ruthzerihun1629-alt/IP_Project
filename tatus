@@ -1,0 +1,29 @@
+[33m7af0ea6[m[33m ([m[1;32mYoyz-byte-patch-1[m[33m)[m Complete vehicle management module and unify application styling
+ .../Admin/booking.html                             |  29 [32m+[m[31m-[m
+ .../Admin/dashboard.html                           |  35 [32m+[m[31m-[m
+ .../Admin/reports.html                             |  39 [32m++[m
+ .../Admin/vehicle_details.html                     |  39 [32m++[m
+ .../Admin/vehicles.html                            | 170 [32m+++++++++[m
+ .../assets/admin-vehicle-details.js                |  79 [32m++++[m
+ .../assets/admin-vehicles.js                       | 209 [32m+++++++++++[m
+ .../assets/customer-vehicle-details.js             |  66 [32m++++[m
+ .../assets/customer-vehicles.js                    |  90 [32m+++++[m
+ .../assets/vehicle-store.js                        |  96 [32m+++++[m
+ .../customer/about.html                            |  56 [32m++[m[31m-[m
+ .../customer/accident_report.html                  |  34 [32m+[m[31m-[m
+ .../customer/booking.html                          |  30 [32m+[m[31m-[m
+ .../customer/booking_confirmation.html             |  28 [32m+[m[31m-[m
+ .../customer/complaint.html                        |  34 [32m+[m[31m-[m
+ .../customer/contact.html                          |  40 [32m+[m[31m-[m
+ .../customer/favorite.html                         |  50 [32m+++[m
+ .../customer/login.html                            |  56 [32m++[m[31m-[m
+ .../customer/mybooking.html                        |  47 [32m++[m[31m-[m
+ .../customer/payment.html                          |  33 [32m+[m[31m-[m
+ .../customer/payment_confirmation.html             |  35 [32m+[m[31m-[m
+ .../customer/receipt.html                          |  34 [32m+[m[31m-[m
+ .../customer/register.html                         |  70 [32m++[m[31m--[m
+ .../customer/vehicle_details.html                  | 124 [32m++[m[31m-----[m
+ .../customer/vehicles.html                         | 300 [32m++++[m[31m-----------[m
+ vehicle-rental-management-system/index.html        |  43 [32m+[m[31m--[m
+ vehicle-rental-management-system/styles.css        | 413 [32m+++++++++++++++++++++[m
+ 27 files changed, 1749 insertions(+), 530 deletions(-)
