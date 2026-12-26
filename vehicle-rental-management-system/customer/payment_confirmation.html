@@ -5,21 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payment Confirmation</title>
+    <link rel="stylesheet" href="../styles.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Vehicle Rental Management System</h1>
-        <hr>
-
-        <nav>
-
-            <a href="payment.html">Payment</a> |
-            <a href="receipt.html">Receipt</a>
-        </nav>
-
-        <hr>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html"><h1>Vehicle Rental</h1></a>
+            <nav class="main-nav" aria-label="Customer navigation">
+                <a href="../index.html">Home</a>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="booking.html">Bookings</a>
+                <a href="mybooking.html">My Bookings</a>
+                <a href="favorite.html">Favorites</a>
+                <a href="payment.html" aria-current="page">Payment</a>
+                <a href="accident_report.html">Accident Report</a>
+                <a href="complaint.html">Complaints</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -84,7 +92,7 @@
             </tr>
             <tr>
                 <td>Payment Status</td>
-                <td><strong>Pending</strong></td>
+                <td><span class="status pending">Pending</span></td>
             </tr>
         </table>
 
@@ -100,7 +108,7 @@
                 <a href=".//receipt.html">View Sample Receipt</a>
             </li>
             <li>
-                <a href="..//customer/payment.html">Return to Payment Page</a>
+                <a href="payment.html">Return to Payment Page</a>
             </li>
 
         </ul>

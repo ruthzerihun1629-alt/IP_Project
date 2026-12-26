@@ -5,20 +5,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Payment Receipt</title>
+    <link rel="stylesheet" href="../styles.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>VEHICLE RENTAL MANAGEMENT SYSTEM</h1>
-        <hr>
-
-        <nav>
-            <a href="payment.html">Payment</a> |
-            <a href="payment_confirmation.html">Payment Confirmation</a>
-        </nav>
-
-        <hr>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html"><h1>Vehicle Rental</h1></a>
+            <nav class="main-nav" aria-label="Customer navigation">
+                <a href="../index.html">Home</a>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="booking.html">Bookings</a>
+                <a href="mybooking.html">My Bookings</a>
+                <a href="favorite.html">Favorites</a>
+                <a href="payment.html" aria-current="page">Payment</a>
+                <a href="accident_report.html">Accident Report</a>
+                <a href="complaint.html">Complaints</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -125,7 +134,7 @@
             </tr>
             <tr>
                 <td>Payment Status</td>
-                <td><b>Successful (Sample)</b></td>
+                <td><span class="status confirmed">Successful (Sample)</span></td>
             </tr>
         </table>
 
@@ -138,7 +147,7 @@
 
             <br><br>
 
-            <a href="..//customer/payment_confirmation.html">
+            <a href="payment_confirmation.html">
                 Back to Payment Confirmation
             </a>
         </center>
