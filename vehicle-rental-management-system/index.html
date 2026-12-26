@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find and rent reliable vehicles for your next journey.">
+    <title>DriveEase Rentals | Home</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="customer/css/ruthz.css">
+</head>
+<body class="ds">
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html"><span class="logo">DE</span><span><strong>DriveEase</strong><small>Rentals</small></span></a>
+        <nav class="main-nav" aria-label="Customer navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="customer/vehicles.html">Vehicles</a>
+        <a href="customer/about.html">About Us</a>
+        <a href="customer/contact.html">Contact</a>
+        </nav>
+        <div class="user-nav">
+            <a class="round fav" href="customer/favorite.html" aria-label="Favorites">♡<b>2</b></a>
+            <a href="customer/mybooking.html">My Bookings</a>
+            <a class="round avatar" href="customer/login.html" aria-label="Account">AM</a>
+        </div>
+    </div>
+</header>
+<main>
+<section class="hero">
+        <p class="eyebrow">Trusted local car rental</p>
+        <h1>Find the right vehicle<br>for your next journey.</h1>
+        <p class="lead">Reliable, affordable rentals for every road ahead. Simple booking, transparent pricing, and local support in Addis Ababa.</p>
+        <div class="actions"><a class="btn" href="customer/vehicles.html">Explore vehicles →</a><a class="btn btn-ghost" href="#how">How it works</a></div>
+        <p>New here? <a href="customer/register.html">Create an Account</a> | <a href="customer/login.html">Sign In</a></p>
+    </section>
+    <section class="search-wrap" aria-label="Find your ideal rental">
+        <form class="search-bar" action="customer/vehicles.html" method="get">
+        <div class="field"><label for="category">Vehicle Category</label><select id="category" name="category"><option value="">All vehicles</option><option>Sedan</option><option>SUV</option><option>Family</option></select></div>
+        <div class="field"><label for="pickup">Pickup Location</label><input type="text" id="pickup" name="location" placeholder="Enter pickup location" required></div>
+        <div class="field"><label for="pickup-date">Pickup Date</label><input type="date" id="pickup-date" name="pickup_date" required></div>
+        <div class="field"><label for="return-date">Return Date</label><input type="date" id="return-date" name="return_date" required></div>
+        <button type="submit">Search Vehicles</button>
+        </form>
+    </section>
+    <section class="">
+        <p class="eyebrow">Featured vehicles</p>
+        <h2>Ready for your next trip</h2>
+    <p>Popular choices, maintained and ready to go.</p>
+    <div class="grid fleet">
+        <article class="vehicle-card">
+            <div class="photo"><img class="vehicle-card-image" src="assets/image/car.jpg" alt="Toyota Corolla"><span class="badge">Available</span><a class="heart" href="customer/favorite.html" aria-label="Favorites">♥</a></div>
+            <div class="vehicle-card-body">
+                <div class="title-row"><div><small>Sedan</small><h3>Toyota Corolla</h3></div><p class="price"><strong>3,000</strong>ETB / day</p></div>
+                <ul class="specs"><li>5 seats</li><li>Automatic</li><li>Petrol</li></ul>
+                <div class="card-buttons"><a class="btn btn-line" href="customer/vehicles.html">View details</a><a class="btn btn-dark" href="customer/booking.html">Book now</a></div>
+            </div>
+        </article>
+        <article class="vehicle-card">
+            <div class="photo"><img class="vehicle-card-image" src="assets/image/car.jpg" alt="Toyota RAV4"><span class="badge">Available</span><a class="heart liked" href="customer/favorite.html" aria-label="Favorites">♥</a></div>
+            <div class="vehicle-card-body">
+                <div class="title-row"><div><small>SUV</small><h3>Toyota RAV4</h3></div><p class="price"><strong>5,500</strong>ETB / day</p></div>
+                <ul class="specs"><li>5 seats</li><li>Automatic</li><li>Petrol</li></ul>
+                <div class="card-buttons"><a class="btn btn-line" href="customer/vehicles.html">View details</a><a class="btn btn-dark" href="customer/booking.html">Book now</a></div>
+            </div>
+        </article>
+        <article class="vehicle-card">
+            <div class="photo"><img class="vehicle-card-image" src="assets/image/car.jpg" alt="Suzuki Swift"><span class="badge">Available</span><a class="heart liked" href="customer/favorite.html" aria-label="Favorites">♥</a></div>
+            <div class="vehicle-card-body">
+                <div class="title-row"><div><small>Hatchback</small><h3>Suzuki Swift</h3></div><p class="price"><strong>2,500</strong>ETB / day</p></div>
+                <ul class="specs"><li>5 seats</li><li>Manual</li><li>Petrol</li></ul>
+                <div class="card-buttons"><a class="btn btn-line" href="customer/vehicles.html">View details</a><a class="btn btn-dark" href="customer/booking.html">Book now</a></div>
+            </div>
+        </article>
+        <article class="vehicle-card">
+            <div class="photo"><img class="vehicle-card-image" src="assets/image/car.jpg" alt="Toyota Hilux"><span class="badge off">Rented</span><a class="heart" href="customer/favorite.html" aria-label="Favorites">♥</a></div>
+            <div class="vehicle-card-body">
+                <div class="title-row"><div><small>Pickup</small><h3>Toyota Hilux</h3></div><p class="price"><strong>6,000</strong>ETB / day</p></div>
+                <ul class="specs"><li>5 seats</li><li>Manual</li><li>Diesel</li></ul>
+                <div class="card-buttons"><a class="btn btn-line" href="customer/vehicles.html">View details</a><span class="btn btn-off">Book now</span></div>
+            </div>
+        </article>
+    </div>
+    <a class="view-all" href="customer/vehicles.html">View all vehicles →</a>
+    </section>
+    <section id="how" class="band center">
+        <p class="eyebrow">Simple and quick</p>
+        <h2>From search to road in three steps</h2>
+    <div class="grid steps">
+        <article class="step"><h3>Choose your vehicle</h3><p>Browse our fleet and compare the features that matter to you.</p></article>
+        <article class="step"><h3>Make your reservation</h3><p>Choose dates and submit your booking request online.</p></article>
+        <article class="step"><h3>Enjoy your journey</h3><p>Pick up your vehicle and drive with confidence.</p></article>
+    </div>
+    </section>
+    <section class="center">
+        <p class="eyebrow">Our service</p>
+        <h2>Why Choose Our Rental Service?</h2>
+    <div class="grid">
+        <article class="card"><h3>✓ Reliable Vehicles</h3><p>Access well-maintained vehicles for a comfortable journey.</p></article>
+        <article class="card"><h3>✓ Easy Booking</h3><p>Browse vehicles and make reservations conveniently.</p></article>
+        <article class="card"><h3>✓ Affordable Options</h3><p>Find rental options that suit your travel needs.</p></article>
+        <article class="card"><h3>✓ Customer Support</h3><p>Get assistance whenever you need help.</p></article>
+    </div>
+    </section>
+    <section class="cta-wrap">
+        <div class="cta"><div><h2>Tell us where you’re going.<br>We’ll help with the rest.</h2><p>Need help choosing?</p></div><div class="actions"><a class="btn" href="customer/contact.html">Talk to our team →</a></div></div>
+    </section>
+</main>
+<footer class="page-footer">
+    <div class="footer-row">
+        <a class="brand" href="index.html"><span class="logo">DE</span><span><strong>DriveEase</strong><small>Rentals</small></span></a>
+        <p>Your Journey, Your Way.<br><small>Illustrative university project prototype.</small></p>
+        <nav aria-label="Footer links"><a href="customer/vehicles.html">Vehicles</a><a href="customer/mybooking.html">My Bookings</a><a href="customer/booking.html">Bookings</a><a href="customer/favorite.html">Favorites</a><a href="customer/payment.html">Payment</a><a href="customer/accident_report.html">Accident Report</a><a href="customer/complaint.html">Complaints</a><a href="customer/login.html">Login</a><a href="customer/register.html">Register</a></nav>
+        <small>&copy; 2026 DriveEase Rentals</small>
+    </div>
+</footer>
+</body>
+</html>
