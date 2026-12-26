@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse and filter vehicles available from the rental service">
+    <title>Vehicles | Vehicle Rental</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html"><h1>Vehicle Rental</h1></a>
+            <nav class="main-nav" aria-label="Customer navigation">
+                <a href="../index.html">Home</a>
+                <a href="vehicles.html" aria-current="page">Vehicles</a>
+                <a href="booking.html">Bookings</a>
+                <a href="favorite.html">Favorites</a>
+                <a href="payment.html">Payment</a>
+                <a href="accident_report.html">Accident Report</a>
+                <a href="complaint.html">Complaints</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="page-heading">
+            <div>
+                <h2>Available Rental Vehicles</h2>
+                <p>Browse vehicles, check availability, and view complete specifications.</p>
+            </div>
+            <a class="button secondary" href="mybooking.html">My Bookings</a>
+        </div>
+
+        <section aria-labelledby="filter-heading">
+            <h3 id="filter-heading" hidden>Vehicle search and filters</h3>
+            <form class="filters" id="vehicle-filters">
+                <div class="field">
+                    <label for="vehicle-search">Search vehicles</label>
+                    <input id="vehicle-search" type="search" name="search" placeholder="Name or model">
+                </div>
+                <div class="field">
+                    <label for="category-filter">Category</label>
+                    <select id="category-filter" name="category">
+                        <option value="">All categories</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="transmission-filter">Transmission</label>
+                    <select id="transmission-filter" name="transmission">
+                        <option value="">All transmissions</option>
+                        <option value="automatic">Automatic</option>
+                        <option value="manual">Manual</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="min-price-filter">Minimum daily price (ETB)</label>
+                    <input id="min-price-filter" type="number" name="min_price" min="0" placeholder="No minimum">
+                </div>
+                <div class="field">
+                    <label for="max-price-filter">Maximum daily price (ETB)</label>
+                    <input id="max-price-filter" type="number" name="max_price" min="0" placeholder="No maximum">
+                </div>
+                <button type="reset" class="secondary">Clear</button>
+            </form>
+        </section>
+
+        <section aria-labelledby="catalogue-heading">
+            <h3 id="catalogue-heading" hidden>Vehicle catalogue</h3>
+            <div class="vehicle-grid" id="vehicle-grid" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Vehicle Rental Management System</p>
+            <a href="contact.html">Contact us</a>
+            <a href="about.html">About us</a>
+        </div>
+    </footer>
+
+    <script src="../assets/vehicle-store.js"></script>
+    <script src="../assets/customer-vehicles.js"></script>
+</body>
+</html>
