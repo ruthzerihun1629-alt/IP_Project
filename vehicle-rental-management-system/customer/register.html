@@ -24,15 +24,15 @@
 
             <nav class="main-nav" aria-label="Customer navigation">
                 <a href="../index.html">Home</a>
-                <a href="../vehicles.html">Vehicles</a>
-                <a href="../booking.html">Bookings</a>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="booking.html">Bookings</a>
                 <a href="mybooking.html">My Bookings</a>
-                <a href="../favorite.html">Favorites</a>
-                <a href="../payment.html">Payment</a>
-                <a href="../accident_report.html">Accident Report</a>
-                <a href="../complaint.html">Complaints</a>
-                <a href="../about.html">About Us</a>
-                <a href="../contact.html">Contact</a>
+                <a href="favorite.html">Favorites</a>
+                <a href="payment.html">Payment</a>
+                <a href="accident_report.html">Accident Report</a>
+                <a href="complaint.html">Complaints</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
                 <a href="login.html">Login</a>
                 <a href="register.html" aria-current="page">Register</a>
             </nav>
@@ -53,33 +53,13 @@
                     <legend>1. Personal Information</legend>
 
                     <label for="firstName">First Name</label>
-                    <input
-                        type="text"
-                        id="firstName"
-                        name="firstName"
-                        placeholder="Enter your first name"
-                        autocomplete="given-name"
-                        required
-                    >
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" autocomplete="given-name" required>
 
                     <label for="lastName">Last Name</label>
-                    <input
-                        type="text"
-                        id="lastName"
-                        name="lastName"
-                        placeholder="Enter your last name"
-                        autocomplete="family-name"
-                        required
-                    >
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" autocomplete="family-name" required>
 
                     <label for="dateOfBirth">Date of Birth</label>
-                    <input
-                        type="date"
-                        id="dateOfBirth"
-                        name="dateOfBirth"
-                        autocomplete="bday"
-                        required
-                    >
+                    <input type="date" id="dateOfBirth" name="dateOfBirth" autocomplete="bday" required>
 
                     <label for="gender">Gender</label>
                     <select id="gender" name="gender" required>
@@ -95,58 +75,23 @@
                     <legend>2. Contact Information</legend>
 
                     <label for="email">Email Address</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="example@email.com"
-                        autocomplete="email"
-                        required
-                    >
+                    <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
 
                     <label for="phone">Phone Number</label>
-                    <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        placeholder="+251 9XXXXXXXX"
-                        autocomplete="tel"
-                        pattern="(\+251|0)9[0-9]{8}"
-                        required
-                    >
+                    <input type="tel" id="phone" name="phone" placeholder="+251 9XXXXXXXX" autocomplete="tel" pattern="(\+251|0)9[0-9]{8}" required>
 
                     <label for="alternativePhone">Alternative Phone Number</label>
-                    <input
-                        type="tel"
-                        id="alternativePhone"
-                        name="alternativePhone"
-                        placeholder="Enter an alternative phone number"
-                    >
+                    <input type="tel" id="alternativePhone" name="alternativePhone" placeholder="Enter an alternative phone number">
                 </fieldset>
 
                 <fieldset>
                     <legend>3. Address Information</legend>
 
                     <label for="country">Country</label>
-                    <input
-                        type="text"
-                        id="country"
-                        name="country"
-                        value="Ethiopia"
-                        autocomplete="country-name"
-                        required
-                    >
+                    <input type="text" id="country" name="country" value="Ethiopia" autocomplete="country-name" required>
 
                     <label for="city">City</label>
-                    <input
-                        type="text"
-                        id="city"
-                        name="city"
-                        list="cities"
-                        placeholder="Enter your city"
-                        autocomplete="address-level2"
-                        required
-                    >
+                    <input type="text" id="city" name="city" list="cities" placeholder="Enter your city" autocomplete="address-level2" required>
 
                     <datalist id="cities">
                         <option value="Addis Ababa">
@@ -158,22 +103,10 @@
                     </datalist>
 
                     <label for="subCity">Sub-city / District</label>
-                    <input
-                        type="text"
-                        id="subCity"
-                        name="subCity"
-                        placeholder="Enter your sub-city or district"
-                    >
+                    <input type="text" id="subCity" name="subCity" placeholder="Enter your sub-city or district">
 
                     <label for="address">Street Address</label>
-                    <textarea
-                        id="address"
-                        name="address"
-                        rows="4"
-                        placeholder="Enter your full residential address"
-                        autocomplete="street-address"
-                        required
-                    ></textarea>
+                    <textarea id="address" name="address" rows="4" placeholder="Enter your full residential address" autocomplete="street-address" required></textarea>
                 </fieldset>
 
                 <fieldset>
@@ -182,46 +115,19 @@
                     <p>Driving licence information is required for rental eligibility verification.</p>
 
                     <label for="licenseNumber">Driving Licence Number</label>
-                    <input
-                        type="text"
-                        id="licenseNumber"
-                        name="licenseNumber"
-                        placeholder="Enter your licence number"
-                        required
-                    >
+                    <input type="text" id="licenseNumber" name="licenseNumber" placeholder="Enter your licence number" required>
 
                     <label for="licenseCountry">Issuing Country</label>
-                    <input
-                        type="text"
-                        id="licenseCountry"
-                        name="licenseCountry"
-                        placeholder="Country that issued your licence"
-                        required
-                    >
+                    <input type="text" id="licenseCountry" name="licenseCountry" placeholder="Country that issued your licence" required>
 
                     <label for="issueDate">Licence Issue Date</label>
-                    <input
-                        type="date"
-                        id="issueDate"
-                        name="issueDate"
-                        required
-                    >
+                    <input type="date" id="issueDate" name="issueDate" required>
 
                     <label for="expiryDate">Licence Expiry Date</label>
-                    <input
-                        type="date"
-                        id="expiryDate"
-                        name="expiryDate"
-                        required
-                    >
+                    <input type="date" id="expiryDate" name="expiryDate" required>
 
                     <label for="licenseUpload">Upload Driving Licence</label>
-                    <input
-                        type="file"
-                        id="licenseUpload"
-                        name="licenseUpload"
-                        accept=".jpg,.jpeg,.png,.pdf"
-                    >
+                    <input type="file" id="licenseUpload" name="licenseUpload" accept=".jpg,.jpeg,.png,.pdf">
 
                     <small>Accepted formats: JPG, PNG, PDF.</small>
                 </fieldset>
@@ -230,57 +136,23 @@
                     <legend>5. Emergency Contact</legend>
 
                     <label for="emergencyName">Contact Person's Full Name</label>
-                    <input
-                        type="text"
-                        id="emergencyName"
-                        name="emergencyName"
-                        placeholder="Enter emergency contact name"
-                        required
-                    >
+                    <input type="text" id="emergencyName" name="emergencyName" placeholder="Enter emergency contact name" required>
 
                     <label for="emergencyPhone">Emergency Contact Phone Number</label>
-                    <input
-                        type="tel"
-                        id="emergencyPhone"
-                        name="emergencyPhone"
-                        placeholder="Enter emergency contact number"
-                        required
-                    >
+                    <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="Enter emergency contact number" required>
 
                     <label for="relationship">Relationship</label>
-                    <input
-                        type="text"
-                        id="relationship"
-                        name="relationship"
-                        placeholder="e.g. Family member, Friend"
-                        required
-                    >
+                    <input type="text" id="relationship" name="relationship" placeholder="e.g. Family member, Friend" required>
                 </fieldset>
 
                 <fieldset>
                     <legend>6. Account Information</legend>
 
                     <label for="password">Create Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        minlength="8"
-                        autocomplete="new-password"
-                        placeholder="At least 8 characters"
-                        required
-                    >
+                    <input type="password" id="password" name="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required>
 
                     <label for="confirm-password">Confirm Password</label>
-                    <input
-                        type="password"
-                        id="confirm-password"
-                        name="confirm-password"
-                        minlength="8"
-                        autocomplete="new-password"
-                        placeholder="Enter password again"
-                        required
-                    >
+                    <input type="password" id="confirm-password" name="confirm-password" minlength="8" autocomplete="new-password" placeholder="Enter password again" required>
                 </fieldset>
 
                 <fieldset>
@@ -318,13 +190,7 @@
                     <legend>8. Agreement</legend>
 
                     <div class="registration-choice">
-                        <input
-                            type="checkbox"
-                            id="terms"
-                            name="terms"
-                            value="accepted"
-                            required
-                        >
+                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
                         <label for="terms">I agree to the terms and conditions.</label>
                     </div>
 

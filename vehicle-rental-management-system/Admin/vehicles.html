@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Administrator vehicle catalogue and management">
+    <title>Vehicle Management | Admin</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="dashboard.html"><h1>Vehicle Rental Admin</h1></a>
+            <nav class="main-nav" aria-label="Administrator navigation">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="vehicles.html" aria-current="page">Vehicles</a>
+                <a href="booking.html">Bookings</a>
+                <a href="reports.html">Reports</a>
+                <a href="../customer/login.html">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="page-heading">
+            <div>
+                <h2>Vehicle Management</h2>
+                <p>Add, edit, remove, and update registered vehicles.</p>
+            </div>
+        </div>
+
+        <p class="confirmation" id="admin-confirmation" role="status"></p>
+
+        <form class="filters" id="admin-filters">
+            <div class="field">
+                <label for="admin-search">Search vehicle ID, name, or registration</label>
+                <input id="admin-search" type="search" name="search" placeholder="Search vehicles">
+            </div>
+            <div class="field">
+                <label for="admin-category">Category</label>
+                <select id="admin-category" name="category">
+                    <option value="">All categories</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="admin-status">Availability</label>
+                <select id="admin-status" name="status">
+                    <option value="">All statuses</option>
+                    <option value="Available">Available</option>
+                    <option value="Rented">Rented</option>
+                    <option value="Under Maintenance">Under Maintenance</option>
+                    <option value="Unavailable">Unavailable</option>
+                </select>
+            </div>
+            <button type="reset" class="secondary">Clear</button>
+        </form>
+
+        <div class="admin-layout">
+            <section aria-labelledby="vehicle-list-heading">
+                <h3 id="vehicle-list-heading">Registered Vehicles</h3>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Vehicle</th>
+                                <th scope="col">Category</th>
+                                <th scope="col">Price / day</th>
+                                <th scope="col">Availability</th>
+                                <th scope="col">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-vehicle-table"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <aside class="admin-panel" aria-labelledby="vehicle-form-heading">
+                <h3 id="vehicle-form-heading">Add Vehicle</h3>
+                <form id="vehicle-form">
+                    <input type="hidden" id="vehicle-id" name="vehicle_id">
+                    <div class="admin-form-grid">
+                        <div class="field">
+                            <label for="make">Make</label>
+                            <input id="make" name="make" type="text" required>
+                        </div>
+                        <div class="field">
+                            <label for="model">Model</label>
+                            <input id="model" name="model" type="text" required>
+                        </div>
+                        <div class="field">
+                            <label for="year">Model year</label>
+                            <input id="year" name="year" type="number" min="1900" max="2100" required>
+                        </div>
+                        <div class="field">
+                            <label for="category">Category</label>
+                            <select id="category" name="category" required>
+                                <option value="Sedan">Sedan</option>
+                                <option value="SUV">SUV</option>
+                                <option value="Sports Car">Sports Car</option>
+                                <option value="Hatchback">Hatchback</option>
+                                <option value="Pickup">Pickup</option>
+                                <option value="Van">Van</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="price">Daily price (ETB)</label>
+                            <input id="price" name="price" type="number" min="0" required>
+                        </div>
+                        <div class="field">
+                            <label for="seats">Seats</label>
+                            <input id="seats" name="seats" type="number" min="1" max="100" required>
+                        </div>
+                        <div class="field">
+                            <label for="transmission">Transmission</label>
+                            <select id="transmission" name="transmission">
+                                <option value="Automatic">Automatic</option>
+                                <option value="Manual">Manual</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="fuel">Fuel type</label>
+                            <select id="fuel" name="fuel">
+                                <option value="Petrol">Petrol</option>
+                                <option value="Diesel">Diesel</option>
+                                <option value="Hybrid">Hybrid</option>
+                                <option value="Electric">Electric</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="availability">Availability</label>
+                            <select id="availability" name="availability">
+                                <option value="Available">Available</option>
+                                <option value="Rented">Rented</option>
+                                <option value="Under Maintenance">Under Maintenance</option>
+                                <option value="Unavailable">Unavailable</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="registration">Registration number</label>
+                            <input id="registration" name="registration" type="text" required>
+                        </div>
+                        <div class="field full">
+                            <label for="description">Description</label>
+                            <textarea id="description" name="description" required></textarea>
+                        </div>
+                        <div class="field full">
+                            <label for="image">Primary image URL</label>
+                            <input id="image" name="image" type="url" placeholder="https://example.com/vehicle.jpg" required>
+                        </div>
+                    </div>
+                    <div class="card-actions" style="margin-top:14px">
+                        <button type="submit" id="save-vehicle">Add Vehicle</button>
+                        <button type="reset" id="cancel-edit" class="secondary">Reset</button>
+                    </div>
+                </form>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Vehicle Rental Management System</p>
+            <a href="../customer/vehicles.html">Customer view</a>
+        </div>
+    </footer>
+
+    <script src="../assets/vehicle-store.js"></script>
+    <script src="../assets/admin-vehicles.js"></script>
+</body>
+</html>
