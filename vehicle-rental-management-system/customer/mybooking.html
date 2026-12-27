@@ -1,50 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="css/customer.css">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="View and manage your vehicle rental bookings.">
 
     <title>My Bookings | Vehicle Rental Management System</title>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="css/customer.css">
+    <link rel="stylesheet" href="css/rut.t.css">
 </head>
 
 <body>
 
-    <header>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html">
+                <h1>Vehicle Rental</h1>
+            </a>
 
-        <h1>Vehicle Rental Management System</h1>
-
-        <p>Manage your vehicle reservations in one place.</p>
-
-        <nav aria-label="Main Navigation">
-    <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../vehicles.html">Browse Vehicles</a></li>
-        <li><a href="../index.html">Logout</a></li>
-    </ul>
-</nav>
-
+            <nav class="main-nav" aria-label="Customer navigation">
+                <a href="../index.html">Home</a>
+                <a href="../vehicles.html">Vehicles</a>
+                <a href="../booking.html">Bookings</a>
+                <a href="mybooking.html" aria-current="page">My Bookings</a>
+                <a href="../favorite.html">Favorites</a>
+                <a href="../payment.html">Payment</a>
+                <a href="../accident_report.html">Accident Report</a>
+                <a href="../complaint.html">Complaints</a>
+                <a href="../about.html">About Us</a>
+                <a href="../contact.html">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+        </div>
     </header>
 
+    <main class="main-container">
 
-    <main>
-
-        <section>
-
+        <section class="details-panel">
             <h2>My Vehicle Bookings</h2>
 
             <p>
                 Welcome to your booking dashboard. Here you can
                 view your reservations and track your rental information.
             </p>
-
         </section>
 
-
-        <!-- Booking Summary -->
-        <section>
-
+        <section class="details-panel">
             <h2>Booking Summary</h2>
 
             <dl>
@@ -60,25 +64,22 @@
                 <dt>Cancelled Bookings</dt>
                 <dd>Reservations that have been cancelled</dd>
             </dl>
-
         </section>
 
-
-        <!-- Search and Filter Bookings -->
-        <section>
-
+        <section class="details-panel">
             <h2>Find a Booking</h2>
 
             <form action="#" method="get">
 
                 <label for="bookingSearch">Booking ID or Vehicle Name:</label>
-                <input type="search" id="bookingSearch" name="search"
-                    placeholder="Search your bookings">
-
-                <br><br>
+                <input
+                    type="search"
+                    id="bookingSearch"
+                    name="search"
+                    placeholder="Search your bookings"
+                >
 
                 <label for="bookingStatus">Booking Status:</label>
-
                 <select id="bookingStatus" name="status">
                     <option value="">All Bookings</option>
                     <option value="pending">Pending</option>
@@ -88,108 +89,76 @@
                     <option value="cancelled">Cancelled</option>
                 </select>
 
-                <br><br>
-
                 <label for="bookingDate">Booking Date:</label>
                 <input type="date" id="bookingDate" name="bookingDate">
-
-                <br><br>
 
                 <button type="submit">Search</button>
                 <button type="reset">Clear Filters</button>
 
             </form>
-
         </section>
 
-
-        <!-- Booking Records -->
-        <section>
-
+        <section class="details-panel">
             <h2>My Reservation Records</h2>
 
-            <table border="1">
+            <div class="table-wrap">
+                <table>
+                    <caption>List of your vehicle rental reservations</caption>
 
-                <caption>List of your vehicle rental reservations</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Booking ID</th>
+                            <th scope="col">Vehicle</th>
+                            <th scope="col">Pickup Date</th>
+                            <th scope="col">Return Date</th>
+                            <th scope="col">Total Cost</th>
+                            <th scope="col">Booking Status</th>
+                            <th scope="col">Action</th>
+                        </tr>
+                    </thead>
 
-                <thead>
-                    <tr>
-                        <th scope="col">Booking ID</th>
-                        <th scope="col">Vehicle</th>
-                        <th scope="col">Pickup Date</th>
-                        <th scope="col">Return Date</th>
-                        <th scope="col">Total Cost</th>
-                        <th scope="col">Booking Status</th>
-                        <th scope="col">Action</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-
-                    <tr>
-                        <td colspan="7">
-                            No bookings to display yet.
-                            Your reservations will appear here after you book a vehicle.
-                        </td>
-                    </tr>
-
-                </tbody>
-
-            </table>
-
+                    <tbody>
+                        <tr>
+                            <td colspan="7">
+                                No bookings to display yet.
+                                Your reservations will appear here after you book a vehicle.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-
-        <!-- Booking Information -->
-        <section>
-
+        <section class="details-panel">
             <h2>Important Booking Information</h2>
 
             <article>
-
                 <h3>Pending</h3>
-
                 <p>Your reservation is waiting for confirmation.</p>
-
             </article>
 
             <article>
-
                 <h3>Confirmed</h3>
-
                 <p>Your vehicle reservation has been approved.</p>
-
             </article>
 
             <article>
-
                 <h3>Active</h3>
-
                 <p>You have collected the vehicle and the rental period is ongoing.</p>
-
             </article>
 
             <article>
-
                 <h3>Completed</h3>
-
                 <p>The rental period has ended and the vehicle has been returned.</p>
-
             </article>
 
             <article>
-
                 <h3>Cancelled</h3>
-
                 <p>The reservation has been cancelled.</p>
-
             </article>
-
         </section>
 
-
-        <aside>
-
+        <aside class="details-panel">
             <h2>Need Assistance?</h2>
 
             <p>
@@ -198,32 +167,23 @@
             </p>
 
             <details>
-
                 <summary>Can I cancel a booking?</summary>
-
                 <p>
                     Cancellation depends on the company's rental
                     and cancellation policies.
                 </p>
-
             </details>
 
             <details>
-
                 <summary>What should I bring when collecting a vehicle?</summary>
-
                 <p>
                     Bring your valid driving licence and any other
                     documents required by the rental company.
                 </p>
-
             </details>
-
         </aside>
 
-
-        <section>
-
+        <section class="details-panel">
             <h2>Ready to Rent a Vehicle?</h2>
 
             <p>
@@ -231,14 +191,11 @@
             </p>
 
             <a href="../index.html">Return to Home Page</a>
-
         </section>
 
     </main>
 
-
     <footer>
-
         <address>
             Vehicle Rental Management System<br>
             Customer Support
@@ -250,9 +207,7 @@
                 All rights reserved.
             </small>
         </p>
-
     </footer>
 
 </body>
-
 </html>
